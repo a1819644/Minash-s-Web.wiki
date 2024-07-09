@@ -14,12 +14,10 @@ To run this website, locate the index.html file and open it on any web browser.
 <img width="1411" alt="Screen Shot 2024-07-09 at 4 21 35 pm" src="https://github.com/a1819644/Minash-s-Web/assets/88136301/31595303-90a7-434e-93b9-8053000ce7b3">
 <img width="1437" alt="Screen Shot 2024-07-09 at 4 21 21 pm" src="https://github.com/a1819644/Minash-s-Web/assets/88136301/64e76546-8667-465b-b2f8-08acd1fe8fdb">
 
-  ##
+  ## Mobile version
 <img width="350" alt="Screen Shot 2024-07-09 at 4 40 23 pm" src="https://github.com/a1819644/Minash-s-Web/assets/88136301/a031698a-8f14-4285-bb71-f4ff79561a42">
 <img width="352" alt="Screen Shot 2024-07-09 at 4 40 12 pm" src="https://github.com/a1819644/Minash-s-Web/assets/88136301/b07b5c0c-9461-4af4-b116-b08377806fd6">
 <img width="351" alt="Screen Shot 2024-07-09 at 4 40 02 pm" src="https://github.com/a1819644/Minash-s-Web/assets/88136301/5ef07a26-eade-4f0c-ae3c-e9c458ec2583">
 <img width="360" alt="Screen Shot 2024-07-09 at 4 39 47 pm" src="https://github.com/a1819644/Minash-s-Web/assets/88136301/a307c09a-fc31-489f-a582-d4f37a3d73db">
-
 <img width="339" alt="Screen Shot 2024-07-09 at 4 40 39 pm" src="https://github.com/a1819644/Minash-s-Web/assets/88136301/e9c3330d-5f4a-4bee-a613-9c54df778342">
-# Mobile Version
 
